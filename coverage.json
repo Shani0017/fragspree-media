@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:20+08:00",
+ "updated": "2026-12-01T01:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,7 +7,7 @@
     {
      "name": "Facebook",
      "last": "Mon 28 Dec 2026, 21:00",
-     "days": 27.9,
+     "days": 27.8,
      "count": 112,
      "next": "Tue 01 Dec 09:00",
      "level": "good",
@@ -31,7 +31,7 @@
     {
      "name": "Instagram",
      "last": "Mon 21 Dec 2026, 09:00",
-     "days": 20.4,
+     "days": 20.3,
      "count": 73,
      "next": "Tue 01 Dec 09:00",
      "level": "good",
@@ -54,26 +54,15 @@
     },
     {
      "name": "YouTube",
-     "last": "Fri 25 Dec 2026, 21:00",
-     "days": 24.9,
-     "count": 87,
-     "next": "Thu 03 Dec 12:30",
+     "last": "Fri 25 Dec 2026, 19:30",
+     "days": 24.8,
+     "count": 13,
+     "next": "Wed 23 Dec 10:30",
      "level": "good",
      "per_day": {
-      "2026-12-03": 4,
-      "2026-12-04": 6,
-      "2026-12-05": 4,
-      "2026-12-06": 1,
-      "2026-12-07": 4,
-      "2026-12-08": 3,
-      "2026-12-09": 3,
-      "2026-12-10": 1,
-      "2026-12-11": 4,
-      "2026-12-12": 4,
-      "2026-12-13": 4,
-      "2026-12-14": 3,
-      "2026-12-15": 2,
-      "2026-12-16": 3
+      "2026-12-23": 4,
+      "2026-12-24": 5,
+      "2026-12-25": 4
      }
     }
    ],
@@ -84,19 +73,19 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "Tue 01 Dec 2026, 12:29",
-     "days": 0.5,
-     "count": 2,
+     "last": "Tue 01 Dec 2026, 16:29",
+     "days": 0.6,
+     "count": 3,
      "next": "Tue 01 Dec 08:59",
      "level": "bad",
      "per_day": {
-      "2026-12-01": 2
+      "2026-12-01": 3
      }
     },
     {
      "name": "Instagram",
      "last": "Tue 16 Feb 2027, 21:00",
-     "days": 77.9,
+     "days": 77.8,
      "count": 119,
      "next": "Tue 01 Dec 09:00",
      "level": "good",
@@ -120,7 +109,7 @@
     {
      "name": "YouTube",
      "last": "Wed 17 Feb 2027, 21:00",
-     "days": 78.9,
+     "days": 78.8,
      "count": 79,
      "next": "Tue 01 Dec 21:00",
      "level": "good",
