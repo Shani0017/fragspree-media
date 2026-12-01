@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:20+08:00",
+ "updated": "2026-12-01T16:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,7 +7,7 @@
     {
      "name": "Facebook",
      "last": "Tue 29 Dec 2026, 12:30",
-     "days": 27.9,
+     "days": 27.8,
      "count": 112,
      "next": "Tue 01 Dec 16:30",
      "level": "good",
@@ -54,15 +54,30 @@
     },
     {
      "name": "YouTube",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
-     "level": "bad",
-     "per_day": {}
+     "last": "Fri 25 Dec 2026, 19:30",
+     "days": 24.1,
+     "count": 77,
+     "next": "Fri 04 Dec 15:00",
+     "level": "good",
+     "per_day": {
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-06": 2,
+      "2026-12-07": 3,
+      "2026-12-08": 2,
+      "2026-12-09": 3,
+      "2026-12-10": 1,
+      "2026-12-11": 2,
+      "2026-12-12": 2,
+      "2026-12-13": 2,
+      "2026-12-14": 3,
+      "2026-12-15": 4,
+      "2026-12-16": 5,
+      "2026-12-17": 8
+     }
     }
    ],
-   "yt_error": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation"
+   "yt_error": null
   },
   {
    "name": "Brain Massage by CN",
@@ -104,15 +119,30 @@
     },
     {
      "name": "YouTube",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
-     "level": "bad",
-     "per_day": {}
+     "last": "Wed 17 Feb 2027, 21:00",
+     "days": 78.2,
+     "count": 79,
+     "next": "Tue 01 Dec 21:00",
+     "level": "good",
+     "per_day": {
+      "2026-12-01": 1,
+      "2026-12-02": 1,
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 1,
+      "2026-12-06": 1,
+      "2026-12-07": 1,
+      "2026-12-08": 1,
+      "2026-12-09": 1,
+      "2026-12-10": 1,
+      "2026-12-11": 1,
+      "2026-12-12": 1,
+      "2026-12-13": 1,
+      "2026-12-14": 1
+     }
     }
    ],
-   "yt_error": "'items'"
+   "yt_error": null
   }
  ]
 }
