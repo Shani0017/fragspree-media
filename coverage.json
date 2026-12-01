@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T17:20+08:00",
+ "updated": "2026-12-01T19:48+08:00",
  "accounts": [
   {
    "name": "FragSpree",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Tue 29 Dec 2026, 12:30",
-     "days": 27.8,
-     "count": 111,
+     "last": "Tue 29 Dec 2026, 16:30",
+     "days": 27.9,
+     "count": 112,
      "next": "Tue 01 Dec 21:00",
      "level": "good",
      "per_day": {
@@ -31,7 +31,7 @@
     {
      "name": "Instagram",
      "last": "Mon 21 Dec 2026, 09:00",
-     "days": 19.7,
+     "days": 19.6,
      "count": 70,
      "next": "Tue 01 Dec 21:00",
      "level": "good",
@@ -55,7 +55,7 @@
     {
      "name": "YouTube",
      "last": "Fri 01 Jan 2027, 15:00",
-     "days": 30.9,
+     "days": 30.8,
      "count": 77,
      "next": "Fri 04 Dec 15:00",
      "level": "good",
@@ -84,17 +84,19 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
+     "last": "Tue 01 Dec 2026, 20:59",
+     "days": 0.1,
+     "count": 1,
+     "next": "Tue 01 Dec 20:59",
      "level": "bad",
-     "per_day": {}
+     "per_day": {
+      "2026-12-01": 1
+     }
     },
     {
      "name": "Instagram",
      "last": "Tue 16 Feb 2027, 21:00",
-     "days": 77.2,
+     "days": 77.1,
      "count": 116,
      "next": "Tue 01 Dec 21:00",
      "level": "good",
@@ -118,7 +120,7 @@
     {
      "name": "YouTube",
      "last": "Wed 17 Feb 2027, 21:00",
-     "days": 78.2,
+     "days": 78.1,
      "count": 79,
      "next": "Tue 01 Dec 21:00",
      "level": "good",
