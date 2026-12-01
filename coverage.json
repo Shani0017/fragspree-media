@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T14:37+08:00",
+ "updated": "2026-12-01T14:38+08:00",
  "accounts": [
   {
    "name": "FragSpree",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Mon 28 Dec 2026, 21:00",
-     "days": 27.3,
-     "count": 110,
+     "last": "Tue 29 Dec 2026, 12:30",
+     "days": 27.9,
+     "count": 112,
      "next": "Tue 01 Dec 16:30",
      "level": "good",
      "per_day": {
@@ -54,22 +54,15 @@
     },
     {
      "name": "YouTube",
-     "last": "Thu 10 Dec 2026, 16:30",
-     "days": 9.1,
-     "count": 12,
-     "next": "Fri 04 Dec 15:00",
-     "level": "good",
-     "per_day": {
-      "2026-12-04": 2,
-      "2026-12-05": 2,
-      "2026-12-06": 2,
-      "2026-12-07": 2,
-      "2026-12-09": 3,
-      "2026-12-10": 1
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "'items'"
   },
   {
    "name": "Brain Massage by CN",
@@ -119,7 +112,7 @@
      "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "'items'"
   }
  ]
 }
