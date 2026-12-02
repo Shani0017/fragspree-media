@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-02T21:20+08:00",
+ "updated": "2026-12-02T22:22+08:00",
  "accounts": [
   {
    "name": "FragSpree",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Wed 30 Dec 2026, 16:30",
-     "days": 27.8,
-     "count": 111,
+     "last": "Wed 30 Dec 2026, 21:00",
+     "days": 27.9,
+     "count": 112,
      "next": "Thu 03 Dec 09:00",
      "level": "good",
      "per_day": {
@@ -31,8 +31,8 @@
     {
      "name": "Instagram",
      "last": "Mon 21 Dec 2026, 09:00",
-     "days": 18.5,
-     "count": 66,
+     "days": 18.4,
+     "count": 67,
      "next": "Thu 03 Dec 09:00",
      "level": "good",
      "per_day": {
@@ -47,37 +47,22 @@
       "2026-12-11": 4,
       "2026-12-12": 4,
       "2026-12-13": 4,
-      "2026-12-14": 3,
+      "2026-12-14": 4,
       "2026-12-15": 3,
       "2026-12-16": 3
      }
     },
     {
      "name": "YouTube",
-     "last": "Fri 01 Jan 2027, 15:00",
-     "days": 29.7,
-     "count": 77,
-     "next": "Fri 04 Dec 15:00",
-     "level": "good",
-     "per_day": {
-      "2026-12-04": 2,
-      "2026-12-05": 2,
-      "2026-12-06": 2,
-      "2026-12-07": 3,
-      "2026-12-08": 2,
-      "2026-12-09": 3,
-      "2026-12-10": 1,
-      "2026-12-11": 2,
-      "2026-12-12": 2,
-      "2026-12-13": 2,
-      "2026-12-14": 2,
-      "2026-12-15": 2,
-      "2026-12-16": 2,
-      "2026-12-17": 3
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL"
   },
   {
    "name": "Brain Massage by CN",
@@ -85,7 +70,7 @@
     {
      "name": "Facebook",
      "last": "Thu 03 Dec 2026, 08:59",
-     "days": 0.5,
+     "days": 0.4,
      "count": 1,
      "next": "Thu 03 Dec 08:59",
      "level": "bad",
@@ -96,7 +81,7 @@
     {
      "name": "Instagram",
      "last": "Tue 16 Feb 2027, 21:00",
-     "days": 76.0,
+     "days": 75.9,
      "count": 111,
      "next": "Thu 03 Dec 09:00",
      "level": "good",
@@ -119,30 +104,15 @@
     },
     {
      "name": "YouTube",
-     "last": "Wed 17 Feb 2027, 21:00",
-     "days": 77.0,
-     "count": 77,
-     "next": "Thu 03 Dec 21:00",
-     "level": "good",
-     "per_day": {
-      "2026-12-03": 1,
-      "2026-12-04": 1,
-      "2026-12-05": 1,
-      "2026-12-06": 1,
-      "2026-12-07": 1,
-      "2026-12-08": 1,
-      "2026-12-09": 1,
-      "2026-12-10": 1,
-      "2026-12-11": 1,
-      "2026-12-12": 1,
-      "2026-12-13": 1,
-      "2026-12-14": 1,
-      "2026-12-15": 1,
-      "2026-12-16": 1
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Max retries exceeded with url: /youtube/v3/channels?part=contentDetails&mine=true (Caused by SSLError("
   }
  ]
 }
