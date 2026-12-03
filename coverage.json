@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:20+08:00",
+ "updated": "2026-12-03T16:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,7 +7,7 @@
     {
      "name": "Facebook",
      "last": "Thu 31 Dec 2026, 12:30",
-     "days": 27.9,
+     "days": 27.8,
      "count": 112,
      "next": "Thu 03 Dec 16:30",
      "level": "good",
@@ -55,7 +55,7 @@
     {
      "name": "YouTube",
      "last": "Fri 01 Jan 2027, 15:00",
-     "days": 29.0,
+     "days": 28.9,
      "count": 77,
      "next": "Fri 04 Dec 15:00",
      "level": "good",
