@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:20+08:00",
+ "updated": "2026-12-04T19:21+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -54,43 +54,29 @@
     },
     {
      "name": "YouTube",
-     "last": "Fri 01 Jan 2027, 15:00",
-     "days": 27.9,
-     "count": 75,
-     "next": "Sat 05 Dec 09:00",
-     "level": "good",
-     "per_day": {
-      "2026-12-05": 2,
-      "2026-12-06": 2,
-      "2026-12-07": 3,
-      "2026-12-08": 2,
-      "2026-12-09": 3,
-      "2026-12-10": 1,
-      "2026-12-11": 2,
-      "2026-12-12": 2,
-      "2026-12-13": 2,
-      "2026-12-14": 2,
-      "2026-12-15": 2,
-      "2026-12-16": 2,
-      "2026-12-17": 3,
-      "2026-12-18": 2
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Brain Massage by CN",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Fri 04 Dec 2026, 20:59",
-     "days": 0.1,
-     "count": 1,
+     "last": "Sat 05 Dec 2026, 08:59",
+     "days": 0.6,
+     "count": 2,
      "next": "Fri 04 Dec 20:59",
      "level": "bad",
      "per_day": {
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
      }
     },
     {
