@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:53+08:00",
+ "updated": "2026-12-08T14:56+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -97,7 +97,7 @@
      "name": "Instagram",
      "last": "Tue 16 Feb 2027, 21:00",
      "days": 70.3,
-     "count": 138,
+     "count": 157,
      "next": "Tue 08 Dec 16:30",
      "level": "good",
      "per_day": {
