@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:20+08:00",
+ "updated": "2026-12-08T18:22+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,12 +7,11 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 55.7,
-     "count": 112,
-     "next": "Tue 08 Dec 16:30",
+     "days": 55.6,
+     "count": 111,
+     "next": "Wed 09 Dec 09:00",
      "level": "good",
      "per_day": {
-      "2026-12-08": 1,
       "2026-12-09": 2,
       "2026-12-10": 2,
       "2026-12-11": 2,
@@ -25,18 +24,18 @@
       "2026-12-18": 2,
       "2026-12-19": 2,
       "2026-12-20": 2,
-      "2026-12-21": 2
+      "2026-12-21": 2,
+      "2026-12-22": 2
      }
     },
     {
      "name": "Instagram",
      "last": "Wed 06 Jan 2027, 21:00",
-     "days": 29.2,
-     "count": 50,
-     "next": "Tue 08 Dec 16:30",
+     "days": 29.1,
+     "count": 49,
+     "next": "Wed 09 Dec 09:00",
      "level": "good",
      "per_day": {
-      "2026-12-08": 1,
       "2026-12-09": 2,
       "2026-12-10": 2,
       "2026-12-11": 2,
@@ -49,59 +48,42 @@
       "2026-12-18": 2,
       "2026-12-19": 2,
       "2026-12-20": 2,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-22": 1
      }
     },
     {
      "name": "YouTube",
-     "last": "Fri 08 Jan 2027, 09:00",
-     "days": 30.7,
-     "count": 67,
-     "next": "Tue 08 Dec 16:30",
-     "level": "good",
-     "per_day": {
-      "2026-12-08": 1,
-      "2026-12-09": 1,
-      "2026-12-10": 1,
-      "2026-12-11": 1,
-      "2026-12-14": 1,
-      "2026-12-16": 1,
-      "2026-12-17": 1,
-      "2026-12-18": 1,
-      "2026-12-19": 1,
-      "2026-12-21": 1,
-      "2026-12-22": 1,
-      "2026-12-23": 1,
-      "2026-12-24": 5,
-      "2026-12-25": 5
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL"
   },
   {
    "name": "Brain Massage by CN",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Tue 08 Dec 2026, 16:29",
-     "days": 0.0,
-     "count": 1,
-     "next": "Tue 08 Dec 16:29",
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
      "level": "bad",
-     "per_day": {
-      "2026-12-08": 1
-     }
+     "per_day": {}
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 80.2,
-     "count": 157,
-     "next": "Tue 08 Dec 16:30",
+     "days": 80.1,
+     "count": 156,
+     "next": "Wed 09 Dec 09:00",
      "level": "good",
      "per_day": {
-      "2026-12-08": 1,
       "2026-12-09": 2,
       "2026-12-10": 2,
       "2026-12-11": 2,
@@ -114,35 +96,21 @@
       "2026-12-18": 2,
       "2026-12-19": 2,
       "2026-12-20": 2,
-      "2026-12-21": 2
+      "2026-12-21": 2,
+      "2026-12-22": 2
      }
     },
     {
      "name": "YouTube",
-     "last": "Wed 17 Feb 2027, 21:00",
-     "days": 71.2,
-     "count": 145,
-     "next": "Tue 08 Dec 16:30",
-     "level": "good",
-     "per_day": {
-      "2026-12-08": 1,
-      "2026-12-09": 2,
-      "2026-12-10": 2,
-      "2026-12-11": 2,
-      "2026-12-12": 2,
-      "2026-12-13": 2,
-      "2026-12-14": 2,
-      "2026-12-15": 2,
-      "2026-12-16": 2,
-      "2026-12-17": 2,
-      "2026-12-18": 2,
-      "2026-12-19": 2,
-      "2026-12-20": 2,
-      "2026-12-21": 2
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL"
   }
  ]
 }
