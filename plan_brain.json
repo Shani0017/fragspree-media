@@ -1,13 +1,5 @@
 [
  {
-  "n": 368,
-  "time": "2026-12-08T09:00:00+08:00",
-  "unix": 1796691600,
-  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/2705d72098ef.mp4",
-  "caption": "Become The Type Of Person\n\nIt starts with a change of just one word on a survey. Researchers asked some people, how important is it to you to vote.\n\nAgree or disagree?\nFollow Brain Massage by CN for real stories that explain how the world works.",
-  "file": "408 Become The Type Of Person - Interview Question.mp4"
- },
- {
   "n": 369,
   "time": "2026-12-08T12:30:00+08:00",
   "unix": 1796704200,
@@ -704,14 +696,6 @@
   "file": "71 The Doubling Penny - Brain Massage Riddle.mp4"
  },
  {
-  "n": 485,
-  "time": "2026-12-07T21:00:00+08:00",
-  "unix": 1796648400,
-  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/bfce31624d37.mp4",
-  "caption": "A teacher holds up a calendar. Some months have thirty one days. Some have thirty. Then she asks the class one simple question. How many months have twenty eight days?\n\nTwenty Eight Days\n\nDrop your answer before the reveal.\nFollow Brain Massage by CN for more.\n\n#braingames #thinkfast #puzzle",
-  "file": "28 Twenty Eight Days - Brain Massage Riddle.mp4"
- },
- {
   "n": 486,
   "time": "2026-12-10T21:00:00+08:00",
   "unix": 1796907600,
@@ -1127,5 +1111,221 @@
   "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/680917cc11e7.jpg",
   "caption": "SQL Trap - Red Or Blue Items\n\nWhat does this query really return?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#sql #coding #brainteaser #programming #puzzle",
   "file": "542 SQL Trap - Red Or Blue Items - Brain Teaser.mp4"
+ },
+ {
+  "n": 536,
+  "time": "2026-12-30T12:30:00+08:00",
+  "unix": 1798605000,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/b8b6cb1f5695.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/bbc02c298fa0.jpg",
+  "caption": "Matchsticks In A Grid\n\nA square grid 4 small squares wide and 4 tall is built from matchsticks, one matchstick for each small side. How many matchsticks are used?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "543 Matchsticks In A Grid - Brain Teaser.mp4"
+ },
+ {
+  "n": 537,
+  "time": "2026-12-30T16:30:00+08:00",
+  "unix": 1798619400,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/6f5290428461.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/b65aee7efe5c.jpg",
+  "caption": "Adding Until You Pass One\n\nPick random numbers between 0 and 1 and keep adding them until the total is more than 1. On average, how many numbers do you need?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "544 Adding Until You Pass One - Brain Teaser.mp4"
+ },
+ {
+  "n": 539,
+  "time": "2026-12-31T12:30:00+08:00",
+  "unix": 1798691400,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/55f740908eaa.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/132267db230f.jpg",
+  "caption": "Python Puzzle - Stepping Through A List\n\nWhat does this code print?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "546 Python Puzzle - Stepping Through A List - Brain Teaser.mp4"
+ },
+ {
+  "n": 540,
+  "time": "2026-12-31T16:30:00+08:00",
+  "unix": 1798705800,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/8b9065cd69c9.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/9dba3caa55f1.jpg",
+  "caption": "The Knight Across The Board\n\nOn an empty chessboard, a knight starts in one corner. What is the fewest moves it needs to reach the opposite corner?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "547 The Knight Across The Board - Brain Teaser.mp4"
+ },
+ {
+  "n": 541,
+  "time": "2027-01-01T09:00:00+08:00",
+  "unix": 1798765200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/5b2f1bf8d5fd.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/5d74ce80ec11.jpg",
+  "caption": "The Last Seat On The Plane\n\n100 people board a plane with 100 seats. The first sits in a random seat. Everyone else takes their own seat if free, otherwise a random free one. What is the chance the last person gets their own seat?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "548 The Last Seat On The Plane - Brain Teaser.mp4"
+ },
+ {
+  "n": 542,
+  "time": "2027-01-01T15:00:00+08:00",
+  "unix": 1798786800,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/7de859f0eb2c.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/34b5869e68b8.jpg",
+  "caption": "A Board Full Of Knights\n\nWhat is the largest number of knights you can put on an 8 by 8 chessboard so that no knight attacks another?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "549 A Board Full Of Knights - Brain Teaser.mp4"
+ },
+ {
+  "n": 543,
+  "time": "2027-01-01T16:30:00+08:00",
+  "unix": 1798792200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/58073fc99e40.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/9058b0573374.jpg",
+  "caption": "Python Puzzle - Brackets Around A Number\n\nWhat does this code print?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "550 Python Puzzle - Brackets Around A Number - Brain Teaser.mp4"
+ },
+ {
+  "n": 544,
+  "time": "2027-01-02T09:00:00+08:00",
+  "unix": 1798851600,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/e6fc07959584.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/d412a9ed0cf4.jpg",
+  "caption": "A Coin Rolls Around A Coin\n\nOne coin rolls without slipping all the way around another coin of the same size that stays still. How many full turns does the rolling coin make about its own centre?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "551 A Coin Rolls Around A Coin - Brain Teaser.mp4"
+ },
+ {
+  "n": 545,
+  "time": "2027-01-02T12:30:00+08:00",
+  "unix": 1798864200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/89fa707a1006.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/cf2fa3e8efa7.jpg",
+  "caption": "Who Rolls The First Six\n\nTwo players take turns rolling one fair die. The first to roll a six wins. What is the chance that the player who starts wins?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "552 Who Rolls The First Six - Brain Teaser.mp4"
+ },
+ {
+  "n": 546,
+  "time": "2027-01-02T16:30:00+08:00",
+  "unix": 1798878600,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/13e70c5828be.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/3e949aa0f067.jpg",
+  "caption": "A Square In A Circle\n\nA square of area 100 square cm has a circle drawn inside it, touching all four sides. A smaller square is drawn inside the circle with its corners on the circle. What is the area of the smaller square?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "553 A Square In A Circle - Brain Teaser.mp4"
+ },
+ {
+  "n": 547,
+  "time": "2027-01-03T09:00:00+08:00",
+  "unix": 1798938000,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/84df0188b0ea.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/90021f11f8c5.jpg",
+  "caption": "Python Puzzle - Counting In A Word\n\nWhat does this code print?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "554 Python Puzzle - Counting In A Word - Brain Teaser.mp4"
+ },
+ {
+  "n": 548,
+  "time": "2027-01-03T12:30:00+08:00",
+  "unix": 1798950600,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/5ea2713b2837.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/163344301352.jpg",
+  "caption": "One Big Pizza Or Two Small\n\nFor the same price you can have one 18 inch pizza or two 12 inch pizzas. All are round and equally thick. Which gives you more pizza?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "555 One Big Pizza Or Two Small - Brain Teaser.mp4"
+ },
+ {
+  "n": 549,
+  "time": "2027-01-03T16:30:00+08:00",
+  "unix": 1798965000,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/286925a69ec5.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/e081508bef86.jpg",
+  "caption": "Find The Bug - A Yes Or No Check\n\nThis code has a bug. Can you spot it?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "556 Find The Bug - A Yes Or No Check - Brain Teaser.mp4"
+ },
+ {
+  "n": 550,
+  "time": "2027-01-04T09:00:00+08:00",
+  "unix": 1799024400,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/0cd13f436c0e.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/78e511ae8d95.jpg",
+  "caption": "The Tower Of Five Discs\n\nMove a tower of 5 discs, biggest at the bottom, from one peg to another using a third peg. Move one disc at a time and never put a bigger disc on a smaller one. What is the fewest moves?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "557 The Tower Of Five Discs - Brain Teaser.mp4"
+ },
+ {
+  "n": 551,
+  "time": "2027-01-04T12:30:00+08:00",
+  "unix": 1799037000,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/b7a7360aa706.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/1daeb36c8e9c.jpg",
+  "caption": "SQL Trap - Sorting Room Numbers\n\nWhat does this query really return?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#sql #coding #brainteaser #programming #puzzle",
+  "file": "558 SQL Trap - Sorting Room Numbers - Brain Teaser.mp4"
+ },
+ {
+  "n": 552,
+  "time": "2027-01-04T16:30:00+08:00",
+  "unix": 1799051400,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/c58a34324b87.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/8c8b897ad2f0.jpg",
+  "caption": "A Frame Around A Photo\n\nA photo is 10 cm by 8 cm. A frame 2 cm wide goes all the way around it. What is the area of the frame alone?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "559 A Frame Around A Photo - Brain Teaser.mp4"
+ },
+ {
+  "n": 553,
+  "time": "2027-01-05T09:00:00+08:00",
+  "unix": 1799110800,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/fb7d861907f5.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/cbc8a9cfc676.jpg",
+  "caption": "Winning A Tennis Game\n\nIn a game of tennis you win each point with a 60% chance. What is your chance of winning the whole game, with the usual deuce rule?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "560 Winning A Tennis Game - Brain Teaser.mp4"
+ },
+ {
+  "n": 554,
+  "time": "2027-01-05T12:30:00+08:00",
+  "unix": 1799123400,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/5d7e1919864b.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/243322ea3979.jpg",
+  "caption": "Two Gears With Marks\n\nA gear with 12 teeth drives a gear with 18 teeth. Both have a mark where they first touch. How many full turns does the small gear make before the two marks meet again?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "561 Two Gears With Marks - Brain Teaser.mp4"
+ },
+ {
+  "n": 555,
+  "time": "2027-01-05T16:30:00+08:00",
+  "unix": 1799137800,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/909c72e586e2.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/a162c8d499f2.jpg",
+  "caption": "Python Puzzle - Or Meets And\n\nWhat does this code print?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "562 Python Puzzle - Or Meets And - Brain Teaser.mp4"
+ },
+ {
+  "n": 556,
+  "time": "2027-01-06T09:00:00+08:00",
+  "unix": 1799197200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/5c9a6fba10bc.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/69409ae6ecf4.jpg",
+  "caption": "A Hundred Days From Now\n\nToday is Monday. What day of the week will it be 100 days from today?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "563 A Hundred Days From Now - Brain Teaser.mp4"
+ },
+ {
+  "n": 557,
+  "time": "2027-01-06T12:30:00+08:00",
+  "unix": 1799209800,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/090102c48a5b.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/4089cbde3426.jpg",
+  "caption": "Find The Bug - Doubling A List\n\nThis code has a bug. Can you spot it?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#python #coding #brainteaser #programming #puzzle",
+  "file": "564 Find The Bug - Doubling A List - Brain Teaser.mp4"
+ },
+ {
+  "n": 558,
+  "time": "2027-01-06T16:30:00+08:00",
+  "unix": 1799224200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/673d4f10c92f.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/82598b5d92bd.jpg",
+  "caption": "Triangles From Twelve Sticks\n\nYou have 12 sticks of equal length and must use all of them to make one triangle, with no sticks broken or overlapped. How many different triangles can you make?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "565 Triangles From Twelve Sticks - Brain Teaser.mp4"
+ },
+ {
+  "n": 559,
+  "time": "2027-01-07T09:00:00+08:00",
+  "unix": 1799283600,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/89a569f353f5.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/bd82ddf08b71.jpg",
+  "caption": "SQL Trap - Names From Two Tables\n\nWhat does this query really return?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#sql #coding #brainteaser #programming #puzzle",
+  "file": "566 SQL Trap - Names From Two Tables - Brain Teaser.mp4"
+ },
+ {
+  "n": 560,
+  "time": "2027-01-07T12:30:00+08:00",
+  "unix": 1799296200,
+  "video_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/11e1cf2f0c9a.mp4",
+  "cover_url": "https://raw.githubusercontent.com/Shani0017/fragspree-media/main/0e0ed885f05e.jpg",
+  "caption": "Four Circles On Paper\n\nDraw 4 circles on a sheet of paper. What is the largest number of separate regions they can cut the paper into, counting the area outside all the circles?\n\nComment your answer, then watch the solution.\nFollow Brain Massage by CN for a new brain teaser every day\n\n#brainteaser #logic #puzzle #maths #problemsolving",
+  "file": "567 Four Circles On Paper - Brain Teaser.mp4"
  }
 ]
