@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:20+08:00",
+ "updated": "2026-12-14T09:07+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,12 +7,12 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 50.4,
-     "count": 101,
-     "next": "Mon 14 Dec 09:00",
+     "days": 50.0,
+     "count": 100,
+     "next": "Mon 14 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-14": 2,
+      "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
@@ -31,12 +31,12 @@
     {
      "name": "Instagram",
      "last": "Wed 06 Jan 2027, 21:00",
-     "days": 23.9,
-     "count": 44,
-     "next": "Mon 14 Dec 09:00",
+     "days": 23.5,
+     "count": 43,
+     "next": "Mon 14 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-14": 2,
+      "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
@@ -54,54 +54,37 @@
     },
     {
      "name": "YouTube",
-     "last": "Mon 25 Jan 2027, 09:00",
-     "days": 42.4,
-     "count": 63,
-     "next": "Mon 14 Dec 09:00",
-     "level": "good",
-     "per_day": {
-      "2026-12-14": 1,
-      "2026-12-16": 1,
-      "2026-12-17": 1,
-      "2026-12-18": 1,
-      "2026-12-19": 1,
-      "2026-12-21": 1,
-      "2026-12-22": 1,
-      "2026-12-23": 1,
-      "2026-12-24": 1,
-      "2026-12-25": 2,
-      "2026-12-26": 1,
-      "2026-12-27": 2,
-      "2026-12-28": 2,
-      "2026-12-29": 1
-     }
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
+     "level": "bad",
+     "per_day": {}
     }
    ],
-   "yt_error": null
+   "yt_error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
   },
   {
    "name": "Brain Massage by CN",
    "plats": [
     {
      "name": "Facebook",
-     "last": "Mon 14 Dec 2026, 08:59",
-     "days": 0.4,
-     "count": 1,
-     "next": "Mon 14 Dec 08:59",
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
      "level": "bad",
-     "per_day": {
-      "2026-12-14": 1
-     }
+     "per_day": {}
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 74.9,
-     "count": 146,
-     "next": "Mon 14 Dec 09:00",
+     "days": 74.5,
+     "count": 145,
+     "next": "Mon 14 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-14": 2,
+      "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
@@ -120,12 +103,12 @@
     {
      "name": "YouTube",
      "last": "Thu 18 Feb 2027, 21:00",
-     "days": 66.9,
-     "count": 134,
-     "next": "Mon 14 Dec 09:00",
+     "days": 66.5,
+     "count": 133,
+     "next": "Mon 14 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-14": 2,
+      "2026-12-14": 1,
       "2026-12-15": 2,
       "2026-12-16": 2,
       "2026-12-17": 2,
