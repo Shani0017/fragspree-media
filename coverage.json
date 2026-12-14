@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:23+08:00",
+ "updated": "2026-12-14T17:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -54,15 +54,30 @@
     },
     {
      "name": "YouTube",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
-     "level": "bad",
-     "per_day": {}
+     "last": "Mon 25 Jan 2027, 09:00",
+     "days": 41.7,
+     "count": 62,
+     "next": "Wed 16 Dec 09:00",
+     "level": "good",
+     "per_day": {
+      "2026-12-16": 1,
+      "2026-12-17": 1,
+      "2026-12-18": 1,
+      "2026-12-19": 1,
+      "2026-12-21": 1,
+      "2026-12-22": 1,
+      "2026-12-23": 1,
+      "2026-12-24": 1,
+      "2026-12-25": 2,
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 2,
+      "2026-12-29": 1,
+      "2026-12-30": 2
+     }
     }
    ],
-   "yt_error": "HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHIL"
+   "yt_error": null
   },
   {
    "name": "Brain Massage by CN",
