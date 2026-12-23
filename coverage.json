@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:22+08:00",
+ "updated": "2026-12-24T01:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,7 +7,7 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 40.4,
+     "days": 40.3,
      "count": 81,
      "next": "Thu 24 Dec 09:00",
      "level": "good",
@@ -31,7 +31,7 @@
     {
      "name": "Instagram",
      "last": "Wed 06 Jan 2027, 21:00",
-     "days": 13.9,
+     "days": 13.8,
      "count": 28,
      "next": "Thu 24 Dec 09:00",
      "level": "good",
@@ -54,15 +54,30 @@
     },
     {
      "name": "YouTube",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
-     "level": "bad",
-     "per_day": {}
+     "last": "Mon 25 Jan 2027, 09:00",
+     "days": 32.3,
+     "count": 55,
+     "next": "Thu 24 Dec 09:00",
+     "level": "good",
+     "per_day": {
+      "2026-12-24": 1,
+      "2026-12-25": 2,
+      "2026-12-26": 1,
+      "2026-12-27": 2,
+      "2026-12-28": 2,
+      "2026-12-29": 1,
+      "2026-12-30": 2,
+      "2026-12-31": 1,
+      "2027-01-01": 2,
+      "2027-01-02": 2,
+      "2027-01-03": 2,
+      "2027-01-04": 2,
+      "2027-01-05": 1,
+      "2027-01-06": 1
+     }
     }
    ],
-   "yt_error": "HTTPSConnectionPool(host='www.googleapis.com', port=443): Max retries exceeded with url: /youtube/v3/videos?part=status&id=v82ndFhl73w%2Czyd-8wBKmVw%2CA6IbkjoLz"
+   "yt_error": null
   },
   {
    "name": "Brain Massage by CN",
@@ -70,7 +85,7 @@
     {
      "name": "Facebook",
      "last": "Thu 24 Dec 2026, 08:59",
-     "days": 0.4,
+     "days": 0.3,
      "count": 1,
      "next": "Thu 24 Dec 08:59",
      "level": "bad",
@@ -81,7 +96,7 @@
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 64.9,
+     "days": 64.8,
      "count": 127,
      "next": "Thu 24 Dec 09:00",
      "level": "good",
@@ -105,7 +120,7 @@
     {
      "name": "YouTube",
      "last": "Thu 18 Feb 2027, 21:00",
-     "days": 56.9,
+     "days": 56.8,
      "count": 114,
      "next": "Thu 24 Dec 09:00",
      "level": "good",
