@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:20+08:00",
+ "updated": "2026-12-29T14:14+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,12 +7,12 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 35.4,
-     "count": 71,
-     "next": "Tue 29 Dec 09:00",
+     "days": 34.8,
+     "count": 70,
+     "next": "Tue 29 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-29": 2,
+      "2026-12-29": 1,
       "2026-12-30": 2,
       "2026-12-31": 2,
       "2027-01-01": 2,
@@ -31,12 +31,12 @@
     {
      "name": "Instagram",
      "last": "Sat 09 Jan 2027, 21:00",
-     "days": 11.9,
-     "count": 24,
-     "next": "Tue 29 Dec 09:00",
+     "days": 11.3,
+     "count": 23,
+     "next": "Tue 29 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-29": 2,
+      "2026-12-29": 1,
       "2026-12-30": 2,
       "2026-12-31": 2,
       "2027-01-01": 2,
@@ -53,7 +53,7 @@
     {
      "name": "YouTube",
      "last": "Mon 25 Jan 2027, 09:00",
-     "days": 27.4,
+     "days": 26.8,
      "count": 47,
      "next": "Tue 29 Dec 21:00",
      "level": "good",
@@ -82,22 +82,24 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
+     "last": "Tue 29 Dec 2026, 20:59",
+     "days": 0.3,
+     "count": 1,
+     "next": "Tue 29 Dec 20:59",
      "level": "bad",
-     "per_day": {}
+     "per_day": {
+      "2026-12-29": 1
+     }
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 59.9,
-     "count": 117,
-     "next": "Tue 29 Dec 09:00",
+     "days": 59.3,
+     "count": 116,
+     "next": "Tue 29 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-29": 2,
+      "2026-12-29": 1,
       "2026-12-30": 2,
       "2026-12-31": 2,
       "2027-01-01": 2,
@@ -116,12 +118,12 @@
     {
      "name": "YouTube",
      "last": "Thu 18 Feb 2027, 21:00",
-     "days": 51.9,
-     "count": 104,
-     "next": "Tue 29 Dec 09:00",
+     "days": 51.3,
+     "count": 103,
+     "next": "Tue 29 Dec 21:00",
      "level": "good",
      "per_day": {
-      "2026-12-29": 2,
+      "2026-12-29": 1,
       "2026-12-30": 2,
       "2026-12-31": 2,
       "2027-01-01": 2,
