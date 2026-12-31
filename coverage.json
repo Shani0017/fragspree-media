@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:20+08:00",
+ "updated": "2026-12-31T14:21+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -83,12 +83,14 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
+     "last": "Thu 31 Dec 2026, 20:59",
+     "days": 0.3,
+     "count": 1,
+     "next": "Thu 31 Dec 20:59",
      "level": "bad",
-     "per_day": {}
+     "per_day": {
+      "2026-12-31": 1
+     }
     },
     {
      "name": "Instagram",
