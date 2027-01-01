@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:19+08:00",
+ "updated": "2027-01-01T22:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,7 +7,7 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 31.5,
+     "days": 31.4,
      "count": 63,
      "next": "Sat 02 Jan 09:00",
      "level": "good",
@@ -30,23 +30,30 @@
     },
     {
      "name": "Instagram",
-     "last": "Wed 06 Jan 2027, 21:00",
-     "days": 5.0,
-     "count": 10,
+     "last": "Wed 13 Jan 2027, 21:00",
+     "days": 11.9,
+     "count": 24,
      "next": "Sat 02 Jan 09:00",
-     "level": "warn",
+     "level": "good",
      "per_day": {
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
       "2027-01-05": 2,
-      "2027-01-06": 2
+      "2027-01-06": 2,
+      "2027-01-07": 2,
+      "2027-01-08": 2,
+      "2027-01-09": 2,
+      "2027-01-10": 2,
+      "2027-01-11": 2,
+      "2027-01-12": 2,
+      "2027-01-13": 2
      }
     },
     {
      "name": "YouTube",
      "last": "Mon 25 Jan 2027, 09:00",
-     "days": 23.5,
+     "days": 23.4,
      "count": 41,
      "next": "Sat 02 Jan 09:00",
      "level": "good",
@@ -75,19 +82,17 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "Sat 02 Jan 2027, 08:59",
-     "days": 0.5,
-     "count": 1,
-     "next": "Sat 02 Jan 08:59",
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
      "level": "bad",
-     "per_day": {
-      "2027-01-02": 1
-     }
+     "per_day": {}
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 56.0,
+     "days": 55.9,
      "count": 109,
      "next": "Sat 02 Jan 09:00",
      "level": "good",
@@ -111,7 +116,7 @@
     {
      "name": "YouTube",
      "last": "Thu 18 Feb 2027, 21:00",
-     "days": 48.0,
+     "days": 47.9,
      "count": 96,
      "next": "Sat 02 Jan 09:00",
      "level": "good",
