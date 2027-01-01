@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:19+08:00",
+ "updated": "2027-01-01T09:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -7,12 +7,12 @@
     {
      "name": "Facebook",
      "last": "Tue 02 Feb 2027, 09:00",
-     "days": 32.1,
-     "count": 65,
-     "next": "Fri 01 Jan 09:00",
+     "days": 32.0,
+     "count": 64,
+     "next": "Fri 01 Jan 21:00",
      "level": "good",
      "per_day": {
-      "2027-01-01": 2,
+      "2027-01-01": 1,
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
@@ -31,12 +31,12 @@
     {
      "name": "Instagram",
      "last": "Wed 06 Jan 2027, 21:00",
-     "days": 5.6,
-     "count": 12,
-     "next": "Fri 01 Jan 09:00",
+     "days": 5.5,
+     "count": 11,
+     "next": "Fri 01 Jan 21:00",
      "level": "good",
      "per_day": {
-      "2027-01-01": 2,
+      "2027-01-01": 1,
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
@@ -47,12 +47,12 @@
     {
      "name": "YouTube",
      "last": "Mon 25 Jan 2027, 09:00",
-     "days": 24.1,
-     "count": 43,
-     "next": "Fri 01 Jan 09:00",
+     "days": 24.0,
+     "count": 42,
+     "next": "Fri 01 Jan 21:00",
      "level": "good",
      "per_day": {
-      "2027-01-01": 2,
+      "2027-01-01": 1,
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
@@ -76,24 +76,22 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "Fri 01 Jan 2027, 08:59",
-     "days": 0.1,
-     "count": 1,
-     "next": "Fri 01 Jan 08:59",
+     "last": "nothing scheduled",
+     "days": 0,
+     "count": 0,
+     "next": "-",
      "level": "bad",
-     "per_day": {
-      "2027-01-01": 1
-     }
+     "per_day": {}
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
-     "days": 56.6,
-     "count": 111,
-     "next": "Fri 01 Jan 09:00",
+     "days": 56.5,
+     "count": 110,
+     "next": "Fri 01 Jan 21:00",
      "level": "good",
      "per_day": {
-      "2027-01-01": 2,
+      "2027-01-01": 1,
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
@@ -112,12 +110,12 @@
     {
      "name": "YouTube",
      "last": "Thu 18 Feb 2027, 21:00",
-     "days": 48.6,
-     "count": 98,
-     "next": "Fri 01 Jan 09:00",
+     "days": 48.5,
+     "count": 97,
+     "next": "Fri 01 Jan 21:00",
      "level": "good",
      "per_day": {
-      "2027-01-01": 2,
+      "2027-01-01": 1,
       "2027-01-02": 2,
       "2027-01-03": 2,
       "2027-01-04": 2,
