@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:20+08:00",
+ "updated": "2027-01-02T23:20+08:00",
  "accounts": [
   {
    "name": "FragSpree",
@@ -30,24 +30,16 @@
     },
     {
      "name": "Instagram",
-     "last": "Thu 14 Jan 2027, 21:00",
-     "days": 11.9,
-     "count": 24,
+     "last": "Wed 06 Jan 2027, 21:00",
+     "days": 3.9,
+     "count": 8,
      "next": "Sun 03 Jan 09:00",
-     "level": "good",
+     "level": "warn",
      "per_day": {
       "2027-01-03": 2,
       "2027-01-04": 2,
       "2027-01-05": 2,
-      "2027-01-06": 2,
-      "2027-01-07": 2,
-      "2027-01-08": 2,
-      "2027-01-09": 2,
-      "2027-01-10": 2,
-      "2027-01-11": 2,
-      "2027-01-12": 2,
-      "2027-01-13": 2,
-      "2027-01-14": 2
+      "2027-01-06": 2
      }
     },
     {
@@ -82,18 +74,20 @@
    "plats": [
     {
      "name": "Facebook",
-     "last": "nothing scheduled",
-     "days": 0,
-     "count": 0,
-     "next": "-",
+     "last": "Sun 03 Jan 2027, 08:59",
+     "days": 0.4,
+     "count": 1,
+     "next": "Sun 03 Jan 08:59",
      "level": "bad",
-     "per_day": {}
+     "per_day": {
+      "2027-01-03": 1
+     }
     },
     {
      "name": "Instagram",
      "last": "Fri 26 Feb 2027, 21:00",
      "days": 54.9,
-     "count": 107,
+     "count": 108,
      "next": "Sun 03 Jan 09:00",
      "level": "good",
      "per_day": {
